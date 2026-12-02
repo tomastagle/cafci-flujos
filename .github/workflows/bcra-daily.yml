@@ -58,6 +58,9 @@ jobs:
       - name: IPC provisorio para deflactar los meses sin IPC (supuesto de macro/ipc_supuesto.json o mediana del REM)
         run: python sync_ipc_prov.py --check || echo "IPC provisorio fallo, sigue"
 
+      - name: Aranceles e IVA aduanero (importaciones, tipo de cambio real, tasa efectiva y rebajas de alicuota) para Argento y el Presentador
+        run: python sync_aranceles.py --check || echo "aranceles fallo, sigue"
+
       - name: Commit de los JSON macro
         run: |
           git config user.name "github-actions[bot]"
