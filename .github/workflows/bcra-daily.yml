@@ -18,7 +18,7 @@ jobs:
           python-version: "3.11"
 
       - name: Instalar dependencias
-        run: pip install openpyxl xlrd
+        run: pip install openpyxl xlrd pypdf
 
       - name: Bajar y reducir BCRA
         run: python sync_bcra.py --check
@@ -34,6 +34,9 @@ jobs:
 
       - name: ICA directo del INDEC (completa 74.3 y 76.3 sin esperar a datos.gob.ar)
         run: python sync_ica.py --check || echo "ICA directo fallo, sigue"
+
+      - name: Recaudacion directa de Hacienda, DNIAF (completa 142.3 sin esperar a datos.gob.ar; Excel o PDF)
+        run: python sync_recaudacion.py --check || echo "recaudacion directa fallo, sigue"
 
       - name: Promedios mensuales de la solapa Monetaria (Argento, bloques/MON)
         run: python sync_monitor_mon.py || echo "monitor_mon fallo, sigue"
@@ -51,6 +54,9 @@ jobs:
 
       - name: REM del BCRA (Ministro y Argento)
         run: python sync_rem.py || echo "REM fallo, sigue"
+
+      - name: IPC provisorio para deflactar los meses sin IPC (supuesto de macro/ipc_supuesto.json o mediana del REM)
+        run: python sync_ipc_prov.py --check || echo "IPC provisorio fallo, sigue"
 
       - name: Commit de los JSON macro
         run: |

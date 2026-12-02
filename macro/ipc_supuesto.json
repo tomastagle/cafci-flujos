@@ -1,0 +1,4 @@
+{
+ "nota": "Supuestos de inflacion mensual (% m/m) para deflactar mientras no sale el IPC del INDEC. Los define Tomas. Si un mes no esta, se usa la mediana del REM.",
+ "supuestos": {"2026-11": 1.8}
+}
