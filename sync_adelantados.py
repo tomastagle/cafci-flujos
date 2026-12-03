@@ -5,7 +5,7 @@ sync_adelantados.py — cuadro de indicadores adelantados de actividad: variaci�
 Deja macro/adelantados.json, que leen el Presentador (lámina "actividad_indicadores") y el Monitor Argentina:
 
   {"meta": {...}, "grupos": ["Actividad", ...],
-   "filas": [{"id", "grupo", "n", "sub", "fuente", "cab": bool, "real": bool, "ult": "AAAA-MM",
+   "filas": [{"id", "grupo", "n", "sub", "fuente", "url": link a la fuente, "cab": bool, "real": bool, "ult": "AAAA-MM",
               "v": {"AAAA-MM": variación interanual en %}, "prov": [meses deflactados con IPC provisorio]}]}
 
 Qué entra y de dónde sale (todo público y automático; nada depende de una carga manual):
@@ -36,6 +36,28 @@ REPO = "https://raw.githubusercontent.com/tomastagle/cafci-flujos/main/macro/%s.
 DESDE = "2023-01"                     # primer mes que se baja (la variación interanual arranca doce meses después)
 GRUPOS = ["Actividad", "Consumo privado", "Gasto público", "Inversión", "Sector externo", "Recaudación", "Monetario"]
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+# Link a la fuente de cada fila (campo "url"): la serie exacta en el explorador de datos.gob.ar cuando el dato sale de ahí,
+# y la página del organismo en el resto. El último mes de fiscal, recaudación e ICA llega directo de Hacienda y del INDEC,
+# así que el explorador puede mostrarlo unos días después.
+_DG = "https://datos.gob.ar/series/api/series/?ids="
+_INDEC = "https://www.indec.gob.ar/indec/web/Nivel4-Tema-"
+_BCRA = "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp"
+_DNRPA = "https://www.dnrpa.gov.ar/portal_dnrpa/estadisticas/rrss_tramites/tram_prov.php?origen=portal_dnrpa&tipo_consulta=inscripciones"
+_BRASIL = "https://comexstat.mdic.gov.br/pt/geral"
+URLS = {"emae": _INDEC + "3-9-48", "emae_A": _INDEC + "3-9-48", "emae_C": _INDEC + "3-9-48", "emae_G": _INDEC + "3-9-48",
+        "ipi": _INDEC + "3-6-14", "salarios": _INDEC + "4-31-61",
+        "isac": _DG + "33.2_ISAC_NIVELRAL_0_M_18_63", "cemento": _DG + "38.3_CEM_1994_M_7",
+        "demanda_elec": _DG + "367.3_DEMANDA_TOTAL__13", "demanda_res": _DG + "367.3_DEMANDA_REIAL__19",
+        "super": _DG + "455.1_VENTAS_PRENAL_0_M_34_10", "mayoristas": _DG + "456.1_VENTAS_PRENAL_0_M_34_85",
+        "shoppings": _DG + "458.1_VENTAS_TOTNAL_0_M_42_19", "icc": _DG + "380.3_ICC_NACIONNAL_0_T_12",
+        "autos": _DNRPA, "motos": _DNRPA, "brasil_expo": _BRASIL, "brasil_impo": _BRASIL,
+        "gasto": _DG + "379.9_ING_ANTES_017__26_83,379.9_SUPERAVIT_017__23_94", "prestaciones": _DG + "379.9_GTOS_CORR_017__35_92",
+        "transf_priv": _DG + "379.9_GTOS_CORR_017_3_0_M_50_79", "gasto_capital": _DG + "379.9_GTOS_CAP_2017__13_60",
+        "impo_bk": _DG + "74.3_IIBCA_0_M_32", "impo_piezas": _DG + "74.3_IIPABC_0_M_50",
+        "expo": _DG + "74.3_IET_0_M_16", "impo": _DG + "74.3_IIT_0_M_25",
+        "rec_total": _DG + "142.3_TOTAL_2001_M_26", "rec_iva": _DG + "142.3_IVA_2001_M_3", "rec_cred_deb": _DG + "142.3_CREDI_2001_M_24",
+        "rec_ganancias": _DG + "142.3_GANAN_2001_M_9", "rec_dex": _DG + "142.3_DEREC_2001_M_20", "rec_seg_soc": _DG + "142.3_SISTE_2001_M_24",
+        "credito": _BCRA, "m2_priv": _BCRA}
 _NV = ssl._create_unverified_context()
 FALLOS = []
 
@@ -168,7 +190,7 @@ def build(hoy=None):
             v = _ia(d, ipc if real else None)
             if not v:
                 raise ValueError("sin variación interanual")
-            filas.append({"id": fid, "grupo": grupo, "n": nombre, "sub": sub, "fuente": fuente, "cab": cab, "real": real,
+            filas.append({"id": fid, "grupo": grupo, "n": nombre, "sub": sub, "fuente": fuente, "cab": cab, "real": real, "url": URLS.get(fid),
                           "ult": max(v), "v": dict(sorted(v.items())), "prov": sorted(m for m in v if real and m in prov)})
         except Exception as e:
             FALLOS.append("%s: %r" % (fid, e))
