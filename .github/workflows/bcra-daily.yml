@@ -64,6 +64,9 @@ jobs:
       - name: Indicadores adelantados de actividad (variacion interanual mes a mes) para el Presentador y Argento
         run: python sync_adelantados.py --check || echo "adelantados fallo, sigue"
 
+      - name: Depositos de la administracion central en bancos (BCRA 210, deflactado) para Argento, data/b_CAJA.json
+        run: python sync_dep_adm.py --check || echo "depositos adm central fallo, sigue"
+
       - name: Commit de los JSON macro
         run: |
           git config user.name "github-actions[bot]"
