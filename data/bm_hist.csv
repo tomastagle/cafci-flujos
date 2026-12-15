@@ -7745,6 +7745,80 @@ fecha,key,nombre,tipo,moneda,vcp,vcp_prev,aum
 2026-11-27,BM Smart Money Market - Clase B,BM Smart Money Market - Clase B,Money Market ARS (T+0),ARS,11161.879,11155.935,68866940943.01
 2026-11-27,Bull Market Liquidez Dólar - Clase A,Bull Market Liquidez Dólar - Clase A,Money Market USD,USD,1003.048,1003.033,2262177.12
 2026-11-27,Bull Market Liquidez Dólar - Clase B,Bull Market Liquidez Dólar - Clase B,Money Market USD,USD,1003.048,1003.033,38461169.69
+2026-11-30,Bull Market Acciones Argentinas - Clase A,Bull Market Acciones Argentinas - Clase A,Renta Variable,ARS,77462.243,76153.275,9277335510.57
+2026-11-30,Bull Market Acciones Argentinas - Clase B,Bull Market Acciones Argentinas - Clase B,Renta Variable,ARS,78262.596,76940.103,2256366956.69
+2026-11-30,BM Smart Corto Plazo - Clase A,BM Smart Corto Plazo - Clase A,Renta Fija ARS T+1,ARS,2170.519,2166.087,1188165321.64
+2026-11-30,BM Smart Corto Plazo - Clase B,BM Smart Corto Plazo - Clase B,Renta Fija ARS T+1,ARS,2208.068,2203.432,16131601917.56
+2026-11-30,BM Smart Corto Plazo - Clase C Ley N° 27.743,BM Smart Corto Plazo - Clase C Ley N° 27.743,Renta Fija ARS T+1,ARS,1461.974,1461.974,0.0
+2026-11-30,Bull Market Renta Fija - Clase A,Bull Market Renta Fija - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-11-30,Bull Market Renta Fija - Clase B,Bull Market Renta Fija - Clase B,Renta Fija ARS T+1,ARS,28407.503,28273.526,67017300817.93
+2026-11-30,BM Active Renta Fija Argentina - Clase A,BM Active Renta Fija Argentina - Clase A,Renta Fija ARS T+1,ARS,22052.442,21966.512,5287806700.9
+2026-11-30,BM Active Renta Fija Argentina - Clase B,BM Active Renta Fija Argentina - Clase B,Renta Fija ARS T+1,ARS,22447.591,22359.661,9977509803.51
+2026-11-30,BM Active Renta Fija Argentina - Clase C Ley N° 27.743,BM Active Renta Fija Argentina - Clase C Ley N° 27.743,Renta Fija ARS T+1,ARS,1093.061,1093.061,0.0
+2026-11-30,Bull Market Ahorro Balanceado II - Clase A,Bull Market Ahorro Balanceado II - Clase A,Renta Fija ARS T+1,ARS,1043.684,1043.684,0.0
+2026-11-30,Bull Market Ahorro Balanceado II - Clase B,Bull Market Ahorro Balanceado II - Clase B,Renta Fija ARS T+1,ARS,1070.619,1065.935,35446209761.31
+2026-11-30,Bull Market Ahorro Balanceado III - Clase A,Bull Market Ahorro Balanceado III - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-11-30,Bull Market Ahorro Balanceado III - Clase B,Bull Market Ahorro Balanceado III - Clase B,Renta Fija ARS T+1,ARS,1015.469,1013.568,5077547645.17
+2026-11-30,Bull Market Ahorro Pesos - Clase A,Bull Market Ahorro Pesos - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-11-30,Bull Market Ahorro Pesos - Clase B,Bull Market Ahorro Pesos - Clase B,Renta Fija ARS T+1,ARS,1444.798,1446.02,221986174031.97
+2026-11-30,Bull Market Ahorro Plus - Clase A,Bull Market Ahorro Plus - Clase A,Renta Fija ARS T+1,ARS,999.8,1000.0,999.8
+2026-11-30,Bull Market Ahorro Plus - Clase B,Bull Market Ahorro Plus - Clase B,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-11-30,Bull Market Ahorro Plus - Clase C,Bull Market Ahorro Plus - Clase C,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-11-30,Bull Market Estrategia - Clase A,Bull Market Estrategia - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-11-30,Bull Market Estrategia - Clase B,Bull Market Estrategia - Clase B,Renta Fija ARS T+1,ARS,1236.896,1235.098,86915728266.73
+2026-11-30,Bull Market Renta Fija Plus - Clase A,Bull Market Renta Fija Plus - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-11-30,Bull Market Renta Fija Plus - Clase B,Bull Market Renta Fija Plus - Clase B,Renta Fija ARS T+1,ARS,1222.628,1220.564,126716929816.02
+2026-11-30,Bull Market Ahorro Dólares - Clase A,Bull Market Ahorro Dólares - Clase A,Renta Fija USD,USD,1072.004,1071.801,11859361.26
+2026-11-30,Bull Market Ahorro Dólares - Clase B,Bull Market Ahorro Dólares - Clase B,Renta Fija USD,USD,1072.003,1071.8,1684180.87
+2026-11-30,Bull Market Renta Fija Dólar - Clase A,Bull Market Renta Fija Dólar - Clase A,Renta Fija USD,USD,1000.0,,0.0
+2026-11-30,Bull Market Renta Fija Dólar - Clase B,Bull Market Renta Fija Dólar - Clase B,Renta Fija USD,USD,981.418,988.686,50801251.4
+2026-11-30,Bull Market Abierto Pymes - Clase A,Bull Market Abierto Pymes - Clase A,PyMEs,ARS,1151.536,1149.369,6160048.14
+2026-11-30,Bull Market Abierto Pymes - Clase B,Bull Market Abierto Pymes - Clase B,PyMEs,ARS,1199.605,1197.348,15194312723.63
+2026-11-30,Bull Market Tactico - Clase A,Bull Market Tactico - Clase A,Retorno Total,ARS,999.8,1000.0,999.8
+2026-11-30,Bull Market Tactico - Clase B,Bull Market Tactico - Clase B,Retorno Total,ARS,1000.0,1000.0,0.0
+2026-11-30,Bull Market Tactico - Clase C,Bull Market Tactico - Clase C,Retorno Total,ARS,1000.0,1000.0,0.0
+2026-11-30,BM Smart Money Market - Clase A,BM Smart Money Market - Clase A,Money Market ARS (T+0),ARS,10617.751,10601.921,3153029121.59
+2026-11-30,BM Smart Money Market - Clase B,BM Smart Money Market - Clase B,Money Market ARS (T+0),ARS,11179.005,11161.879,54484104811.26
+2026-11-30,Bull Market Liquidez Dólar - Clase A,Bull Market Liquidez Dólar - Clase A,Money Market USD,USD,1003.087,1003.048,2291383.04
+2026-11-30,Bull Market Liquidez Dólar - Clase B,Bull Market Liquidez Dólar - Clase B,Money Market USD,USD,1003.087,1003.048,37391253.49
+2026-12-14,Bull Market Acciones Argentinas - Clase A,Bull Market Acciones Argentinas - Clase A,Renta Variable,ARS,78104.805,77048.8,9264188675.53
+2026-12-14,Bull Market Acciones Argentinas - Clase B,Bull Market Acciones Argentinas - Clase B,Renta Variable,ARS,78911.798,77844.882,2275083915.59
+2026-12-14,BM Smart Corto Plazo - Clase A,BM Smart Corto Plazo - Clase A,Renta Fija ARS T+1,ARS,2186.286,2185.399,1155200628.64
+2026-12-14,BM Smart Corto Plazo - Clase B,BM Smart Corto Plazo - Clase B,Renta Fija ARS T+1,ARS,2224.704,2223.674,15135108901.81
+2026-12-14,BM Smart Corto Plazo - Clase C Ley N° 27.743,BM Smart Corto Plazo - Clase C Ley N° 27.743,Renta Fija ARS T+1,ARS,1461.974,1461.974,0.0
+2026-12-14,Bull Market Renta Fija - Clase A,Bull Market Renta Fija - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-12-14,Bull Market Renta Fija - Clase B,Bull Market Renta Fija - Clase B,Renta Fija ARS T+1,ARS,28560.682,28555.202,67378672859.32
+2026-12-14,BM Active Renta Fija Argentina - Clase A,BM Active Renta Fija Argentina - Clase A,Renta Fija ARS T+1,ARS,22122.916,22099.34,5174971983.81
+2026-12-14,BM Active Renta Fija Argentina - Clase B,BM Active Renta Fija Argentina - Clase B,Renta Fija ARS T+1,ARS,22521.488,22497.025,9381920008.36
+2026-12-14,BM Active Renta Fija Argentina - Clase C Ley N° 27.743,BM Active Renta Fija Argentina - Clase C Ley N° 27.743,Renta Fija ARS T+1,ARS,1093.061,1093.061,0.0
+2026-12-14,Bull Market Ahorro Balanceado - Clase A,Bull Market Ahorro Balanceado - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-12-14,Bull Market Ahorro Balanceado - Clase B,Bull Market Ahorro Balanceado - Clase B,Renta Fija ARS T+1,ARS,1452.458,1450.189,106989436116.46
+2026-12-14,Bull Market Ahorro Balanceado II - Clase A,Bull Market Ahorro Balanceado II - Clase A,Renta Fija ARS T+1,ARS,1043.684,1043.684,0.0
+2026-12-14,Bull Market Ahorro Balanceado II - Clase B,Bull Market Ahorro Balanceado II - Clase B,Renta Fija ARS T+1,ARS,1074.372,1074.23,38722772047.65
+2026-12-14,Bull Market Ahorro Balanceado III - Clase A,Bull Market Ahorro Balanceado III - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-12-14,Bull Market Ahorro Balanceado III - Clase B,Bull Market Ahorro Balanceado III - Clase B,Renta Fija ARS T+1,ARS,1030.085,1031.593,5150632808.29
+2026-12-14,Bull Market Ahorro Plus - Clase A,Bull Market Ahorro Plus - Clase A,Renta Fija ARS T+1,ARS,1003.227,1002.541,36413310.78
+2026-12-14,Bull Market Ahorro Plus - Clase B,Bull Market Ahorro Plus - Clase B,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-12-14,Bull Market Ahorro Plus - Clase C,Bull Market Ahorro Plus - Clase C,Renta Fija ARS T+1,ARS,1004.051,1003.34,1106738720.26
+2026-12-14,Bull Market Dinamico - Clase A,Bull Market Dinamico - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-12-14,Bull Market Dinamico - Clase B,Bull Market Dinamico - Clase B,Renta Fija ARS T+1,ARS,999.99,1000.0,999.99
+2026-12-14,Bull Market Estrategia - Clase A,Bull Market Estrategia - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-12-14,Bull Market Estrategia - Clase B,Bull Market Estrategia - Clase B,Renta Fija ARS T+1,ARS,1245.909,1243.953,87549080057.21
+2026-12-14,Bull Market Renta Fija Plus - Clase A,Bull Market Renta Fija Plus - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
+2026-12-14,Bull Market Renta Fija Plus - Clase B,Bull Market Renta Fija Plus - Clase B,Renta Fija ARS T+1,ARS,1231.223,1229.558,62804788216.96
+2026-12-14,Bull Market Ahorro Dólares - Clase A,Bull Market Ahorro Dólares - Clase A,Renta Fija USD,USD,1074.171,1073.491,12814053.09
+2026-12-14,Bull Market Ahorro Dólares - Clase B,Bull Market Ahorro Dólares - Clase B,Renta Fija USD,USD,1074.17,1073.49,1486841.38
+2026-12-14,Bull Market Renta Fija Dólar - Clase A,Bull Market Renta Fija Dólar - Clase A,Renta Fija USD,USD,1000.0,,0.0
+2026-12-14,Bull Market Renta Fija Dólar - Clase B,Bull Market Renta Fija Dólar - Clase B,Renta Fija USD,USD,976.145,975.855,24607210.93
+2026-12-14,Bull Market Abierto Pymes - Clase A,Bull Market Abierto Pymes - Clase A,PyMEs,ARS,1160.094,1159.03,6863837.39
+2026-12-14,Bull Market Abierto Pymes - Clase B,Bull Market Abierto Pymes - Clase B,PyMEs,ARS,1208.52,1207.412,15307230364.07
+2026-12-14,Bull Market Tactico - Clase A,Bull Market Tactico - Clase A,Retorno Total,ARS,1006.579,1005.5,11581851.37
+2026-12-14,Bull Market Tactico - Clase B,Bull Market Tactico - Clase B,Retorno Total,ARS,1000.0,1000.0,0.0
+2026-12-14,Bull Market Tactico - Clase C,Bull Market Tactico - Clase C,Retorno Total,ARS,1000.0,1000.0,0.0
+2026-12-14,BM Smart Money Market - Clase A,BM Smart Money Market - Clase A,Money Market ARS (T+0),ARS,10696.64,10680.168,2956434026.19
+2026-12-14,BM Smart Money Market - Clase B,BM Smart Money Market - Clase B,Money Market ARS (T+0),ARS,11264.224,11246.416,44282781715.77
+2026-12-14,Bull Market Liquidez Dólar - Clase A,Bull Market Liquidez Dólar - Clase A,Money Market USD,USD,1003.312,1003.27,7081871.91
+2026-12-14,Bull Market Liquidez Dólar - Clase B,Bull Market Liquidez Dólar - Clase B,Money Market USD,USD,1003.312,1003.27,42387678.48
 2026-12-11,Bull Market Acciones Argentinas - Clase A,Bull Market Acciones Argentinas - Clase A,Renta Variable,ARS,76239.415,,9043098966.59
 2026-12-11,Bull Market Acciones Argentinas - Clase B,Bull Market Acciones Argentinas - Clase B,Renta Variable,ARS,77027.134,,2220747716.48
 2026-12-11,BM Smart Corto Plazo - Clase A,BM Smart Corto Plazo - Clase A,Renta Fija ARS T+1,ARS,2181.478,,1161585497.82
@@ -7999,39 +8073,3 @@ fecha,key,nombre,tipo,moneda,vcp,vcp_prev,aum
 2026-12-01,BM Smart Money Market - Clase B,BM Smart Money Market - Clase B,Money Market ARS (T+0),ARS,11185.045,11179.005,57339019966.58
 2026-12-01,Bull Market Liquidez Dólar - Clase A,Bull Market Liquidez Dólar - Clase A,Money Market USD,USD,1003.105,1003.087,2354565.43
 2026-12-01,Bull Market Liquidez Dólar - Clase B,Bull Market Liquidez Dólar - Clase B,Money Market USD,USD,1003.105,1003.087,37272445.44
-2026-11-30,Bull Market Acciones Argentinas - Clase A,Bull Market Acciones Argentinas - Clase A,Renta Variable,ARS,77462.243,76153.275,9277335510.57
-2026-11-30,Bull Market Acciones Argentinas - Clase B,Bull Market Acciones Argentinas - Clase B,Renta Variable,ARS,78262.596,76940.103,2256366956.69
-2026-11-30,BM Smart Corto Plazo - Clase A,BM Smart Corto Plazo - Clase A,Renta Fija ARS T+1,ARS,2170.519,2166.087,1188165321.64
-2026-11-30,BM Smart Corto Plazo - Clase B,BM Smart Corto Plazo - Clase B,Renta Fija ARS T+1,ARS,2208.068,2203.432,16131601917.56
-2026-11-30,BM Smart Corto Plazo - Clase C Ley N° 27.743,BM Smart Corto Plazo - Clase C Ley N° 27.743,Renta Fija ARS T+1,ARS,1461.974,1461.974,0.0
-2026-11-30,Bull Market Renta Fija - Clase A,Bull Market Renta Fija - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
-2026-11-30,Bull Market Renta Fija - Clase B,Bull Market Renta Fija - Clase B,Renta Fija ARS T+1,ARS,28407.503,28273.526,67017300817.93
-2026-11-30,BM Active Renta Fija Argentina - Clase A,BM Active Renta Fija Argentina - Clase A,Renta Fija ARS T+1,ARS,22052.442,21966.512,5287806700.9
-2026-11-30,BM Active Renta Fija Argentina - Clase B,BM Active Renta Fija Argentina - Clase B,Renta Fija ARS T+1,ARS,22447.591,22359.661,9977509803.51
-2026-11-30,BM Active Renta Fija Argentina - Clase C Ley N° 27.743,BM Active Renta Fija Argentina - Clase C Ley N° 27.743,Renta Fija ARS T+1,ARS,1093.061,1093.061,0.0
-2026-11-30,Bull Market Ahorro Balanceado II - Clase A,Bull Market Ahorro Balanceado II - Clase A,Renta Fija ARS T+1,ARS,1043.684,1043.684,0.0
-2026-11-30,Bull Market Ahorro Balanceado II - Clase B,Bull Market Ahorro Balanceado II - Clase B,Renta Fija ARS T+1,ARS,1070.619,1065.935,35446209761.31
-2026-11-30,Bull Market Ahorro Balanceado III - Clase A,Bull Market Ahorro Balanceado III - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
-2026-11-30,Bull Market Ahorro Balanceado III - Clase B,Bull Market Ahorro Balanceado III - Clase B,Renta Fija ARS T+1,ARS,1015.469,1013.568,5077547645.17
-2026-11-30,Bull Market Ahorro Pesos - Clase A,Bull Market Ahorro Pesos - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
-2026-11-30,Bull Market Ahorro Pesos - Clase B,Bull Market Ahorro Pesos - Clase B,Renta Fija ARS T+1,ARS,1444.798,1446.02,221986174031.97
-2026-11-30,Bull Market Ahorro Plus - Clase A,Bull Market Ahorro Plus - Clase A,Renta Fija ARS T+1,ARS,999.8,1000.0,999.8
-2026-11-30,Bull Market Ahorro Plus - Clase B,Bull Market Ahorro Plus - Clase B,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
-2026-11-30,Bull Market Ahorro Plus - Clase C,Bull Market Ahorro Plus - Clase C,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
-2026-11-30,Bull Market Estrategia - Clase A,Bull Market Estrategia - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
-2026-11-30,Bull Market Estrategia - Clase B,Bull Market Estrategia - Clase B,Renta Fija ARS T+1,ARS,1236.896,1235.098,86915728266.73
-2026-11-30,Bull Market Renta Fija Plus - Clase A,Bull Market Renta Fija Plus - Clase A,Renta Fija ARS T+1,ARS,1000.0,1000.0,0.0
-2026-11-30,Bull Market Renta Fija Plus - Clase B,Bull Market Renta Fija Plus - Clase B,Renta Fija ARS T+1,ARS,1222.628,1220.564,126716929816.02
-2026-11-30,Bull Market Ahorro Dólares - Clase A,Bull Market Ahorro Dólares - Clase A,Renta Fija USD,USD,1072.004,1071.801,11859361.26
-2026-11-30,Bull Market Ahorro Dólares - Clase B,Bull Market Ahorro Dólares - Clase B,Renta Fija USD,USD,1072.003,1071.8,1684180.87
-2026-11-30,Bull Market Renta Fija Dólar - Clase A,Bull Market Renta Fija Dólar - Clase A,Renta Fija USD,USD,1000.0,,0.0
-2026-11-30,Bull Market Renta Fija Dólar - Clase B,Bull Market Renta Fija Dólar - Clase B,Renta Fija USD,USD,981.418,988.686,50801251.4
-2026-11-30,Bull Market Abierto Pymes - Clase A,Bull Market Abierto Pymes - Clase A,PyMEs,ARS,1151.536,1149.369,6160048.14
-2026-11-30,Bull Market Abierto Pymes - Clase B,Bull Market Abierto Pymes - Clase B,PyMEs,ARS,1199.605,1197.348,15194312723.63
-2026-11-30,Bull Market Tactico - Clase A,Bull Market Tactico - Clase A,Retorno Total,ARS,999.8,1000.0,999.8
-2026-11-30,Bull Market Tactico - Clase B,Bull Market Tactico - Clase B,Retorno Total,ARS,1000.0,1000.0,0.0
-2026-11-30,Bull Market Tactico - Clase C,Bull Market Tactico - Clase C,Retorno Total,ARS,1000.0,1000.0,0.0
-2026-11-30,BM Smart Money Market - Clase A,BM Smart Money Market - Clase A,Money Market ARS (T+0),ARS,10617.751,10601.921,3153029121.59
-2026-11-30,BM Smart Money Market - Clase B,BM Smart Money Market - Clase B,Money Market ARS (T+0),ARS,11179.005,11161.879,54484104811.26
-2026-11-30,Bull Market Liquidez Dólar - Clase A,Bull Market Liquidez Dólar - Clase A,Money Market USD,USD,1003.087,1003.048,2291383.04
-2026-11-30,Bull Market Liquidez Dólar - Clase B,Bull Market Liquidez Dólar - Clase B,Money Market USD,USD,1003.087,1003.048,37391253.49
